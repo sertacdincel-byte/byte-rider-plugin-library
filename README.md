@@ -44,6 +44,8 @@ Nothing changes: it keeps getting updates from there. Rider remembers the addres
 
 To switch, add the library address first. Then, for each plugin, open **Settings → Plugins → Installed**, select it, and under **Additional Info** set **Updates from** to the library address. Remove the old addresses only after that.
 
+**Older versions, from before 28 December 2026,** have other plugin ids, so Rider does not offer the new ones as updates. Install each plugin once from this library and restart Rider: the new version takes the place of the old one and gets its updates from here.
+
 ## Development
 
 `updatePlugins.xml` is generated; do not edit it. `./update.ps1` (PowerShell 7) rebuilds it from the latest release of every plugin in `plugins.json`, and stops without writing if any of them has a problem. A GitHub workflow runs it daily and on demand. To add a plugin, add its id and repository to `plugins.json` and a row to both READMEs.

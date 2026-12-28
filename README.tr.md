@@ -44,6 +44,8 @@ Hiçbir şey değişmez, güncellemeleri oradan almaya devam eder. Rider her ekl
 
 Geçmek için önce kütüphane adresini ekle. Sonra her eklenti için **Settings → Plugins → Installed** altında eklentiyi seç ve **Additional Info** içindeki **Updates from** alanını kütüphane adresine çevir. Eski adresleri ancak bundan sonra sil.
 
+**28 Aralık 2026'dan önceki sürümlerin** eklenti kimlikleri farklıdır, bu yüzden Rider yenilerini güncelleme olarak sunmaz. Her eklentiyi bu kütüphaneden bir kez kur ve Rider'ı yeniden başlat: yeni sürüm eskisinin yerine geçer ve güncellemelerini buradan alır.
+
 ## Geliştirme
 
 `updatePlugins.xml` otomatik üretilir, elle düzenleme. Ayrıntılar [İngilizce README](README.md#development) içinde.

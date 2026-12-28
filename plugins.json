@@ -1,8 +1,8 @@
 [
-  { "id": "com.bytelab.fbxdiff",     "repo": "sertacdincel-byte/rider-fbx-diff" },
-  { "id": "com.bytelab.fguipreview", "repo": "sertacdincel-byte/rider-fairygui-preview" },
-  { "id": "com.bytelab.lubandiff",   "repo": "sertacdincel-byte/rider-luban-table-viewer" },
-  { "id": "com.bytelab.nocheckout",  "repo": "sertacdincel-byte/rider-merge-without-checkout" },
-  { "id": "com.bytelab.plasticlog",  "repo": "sertacdincel-byte/rider-plastic-log" },
-  { "id": "com.bytelab.unitydiff",   "repo": "sertacdincel-byte/rider-unity-scene-diff" }
+  { "id": "com.byte.fbxdiff",     "repo": "sertacdincel-byte/rider-fbx-diff" },
+  { "id": "com.byte.fguipreview", "repo": "sertacdincel-byte/rider-fairygui-preview" },
+  { "id": "com.byte.lubandiff",   "repo": "sertacdincel-byte/rider-luban-table-viewer" },
+  { "id": "com.byte.nocheckout",  "repo": "sertacdincel-byte/rider-merge-without-checkout" },
+  { "id": "com.byte.plasticlog",  "repo": "sertacdincel-byte/rider-plastic-log" },
+  { "id": "com.byte.unitydiff",   "repo": "sertacdincel-byte/rider-unity-scene-diff" }
 ]
