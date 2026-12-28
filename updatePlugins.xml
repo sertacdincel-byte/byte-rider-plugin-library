@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <plugin id="com.bytelab.fbxdiff" url="https://github.com/sertacdincel-byte/rider-fbx-diff/releases/download/v1.0.2/FbxDiff-1.0.2.zip" version="1.0.2">
+  <plugin id="com.byte.fbxdiff" url="https://github.com/sertacdincel-byte/rider-fbx-diff/releases/download/v1.1.0/FbxDiff-1.1.0.zip" version="1.1.0">
     <idea-version since-build="262" />
     <name>FBX Diff Viewer</name>
     <vendor>BYTE</vendor>
@@ -17,6 +17,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-fbx-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.1.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>1.0.2</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
@@ -31,7 +35,7 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.fguipreview" url="https://github.com/sertacdincel-byte/rider-fairygui-preview/releases/download/v1.2.3/FguiPreview-1.2.3.zip" version="1.2.3">
+  <plugin id="com.byte.fguipreview" url="https://github.com/sertacdincel-byte/rider-fairygui-preview/releases/download/v1.3.0/FguiPreview-1.3.0.zip" version="1.3.0">
     <idea-version since-build="262" />
     <name>FairyGUI Preview</name>
     <vendor>BYTE</vendor>
@@ -49,6 +53,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-fairygui-preview#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.3.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>1.2.3</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
@@ -77,7 +85,7 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.lubandiff" url="https://github.com/sertacdincel-byte/rider-luban-table-viewer/releases/download/v1.1.2/LubanTableViewer-1.1.2.zip" version="1.1.2">
+  <plugin id="com.byte.lubandiff" url="https://github.com/sertacdincel-byte/rider-luban-table-viewer/releases/download/v1.2.0/LubanTableViewer-1.2.0.zip" version="1.2.0">
     <idea-version since-build="262" />
     <name>Luban Table Viewer</name>
     <vendor>BYTE</vendor>
@@ -94,6 +102,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.2.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>1.1.2</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
@@ -114,7 +126,7 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.nocheckout" url="https://github.com/sertacdincel-byte/rider-merge-without-checkout/releases/download/v0.3.1/MergeWithoutCheckout-0.3.1.zip" version="0.3.1">
+  <plugin id="com.byte.nocheckout" url="https://github.com/sertacdincel-byte/rider-merge-without-checkout/releases/download/v0.4.0/MergeWithoutCheckout-0.4.0.zip" version="0.4.0">
     <idea-version since-build="263" />
     <name>Merge Without Checkout</name>
     <vendor>BYTE</vendor>
@@ -132,6 +144,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>0.4.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>0.3.1</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
@@ -152,7 +168,7 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.plasticlog" url="https://github.com/sertacdincel-byte/rider-plastic-log/releases/download/v0.5.2/PlasticLog-0.5.2.zip" version="0.5.2">
+  <plugin id="com.byte.plasticlog" url="https://github.com/sertacdincel-byte/rider-plastic-log/releases/download/v0.6.0/PlasticLog-0.6.0.zip" version="0.6.0">
     <idea-version since-build="263" />
     <name>Plastic Log</name>
     <vendor>BYTE</vendor>
@@ -171,6 +187,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-plastic-log#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>0.6.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>0.5.2</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
@@ -205,7 +225,7 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.unitydiff" url="https://github.com/sertacdincel-byte/rider-unity-scene-diff/releases/download/v1.1.2/UnitySceneDiff-1.1.2.zip" version="1.1.2">
+  <plugin id="com.byte.unitydiff" url="https://github.com/sertacdincel-byte/rider-unity-scene-diff/releases/download/v1.2.0/UnitySceneDiff-1.2.0.zip" version="1.2.0">
     <idea-version since-build="263" />
     <name>Unity Scene Diff</name>
     <vendor>BYTE</vendor>
@@ -223,6 +243,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.2.0</b></p>
+    <ul>
+      <li>New plugin id, under the BYTE name. Rider sees this version as a new plugin and does not offer it as an update: install it once, then restart Rider. It takes the place of the older version.</li>
+    </ul>
     <p><b>1.1.2</b></p>
     <ul>
       <li>The vendor is now shown as BYTE.</li>
