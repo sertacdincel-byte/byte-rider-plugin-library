@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugins>
+  <plugin id="com.bytelab.fbxdiff" url="https://github.com/sertacdincel-byte/rider-fbx-diff/releases/download/v1.0.1/FbxDiff-1.0.1.zip" version="1.0.1">
+    <idea-version since-build="262" />
+    <name>FBX Diff Viewer</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>View FBX models in 3D inside Rider, and compare two revisions side by side with statistics.</p>
+    <ul>
+      <li><b>3D diff:</b> any two-sided diff of an <code>.fbx</code> opens two views with synchronized cameras, instead of <i>"Cannot show diff for an unknown file type"</i>.</li>
+      <li><b>Statistics with deltas:</b> triangles, vertices (close to Unity's imported count), unique positions, bones, blend shapes, UV sets and materials per mesh, plus LOD totals, animation clips and material usage.</li>
+      <li><b>Single-file viewer:</b> open an <code>.fbx</code> in the editor to look at it.</li>
+      <li><b>View options:</b> clay, original and normals shading, wireframe, skeleton, LOD filter and animation playback.</li>
+    </ul>
+    <p><b>Getting started:</b> Select a commit that changed an FBX file in the Git log, right-click the file and choose <b>Show Diff</b>.</p>
+    <p><b>Requirements:</b> FBX 7.x files, binary or ASCII, up to 256 MB. Everything runs locally in the IDE's embedded browser; no data leaves the machine.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-fbx-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>1.0.1</b></p>
+    <ul>
+      <li>Clearer description, with links to the documentation.</li>
+    </ul>
+    <p><b>1.0.0</b></p>
+    <ul>
+      <li>First release: FBX diff viewer, single-file viewer, mesh/LOD/animation/material statistics.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+  <plugin id="com.bytelab.fguipreview" url="https://github.com/sertacdincel-byte/rider-fairygui-preview/releases/download/v1.2.2/FguiPreview-1.2.2.zip" version="1.2.2">
+    <idea-version since-build="262" />
+    <name>FairyGUI Preview</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>Live visual preview and visual diff of FairyGUI component XML files, next to the XML editor.</p>
+    <ul>
+      <li><b>Live preview:</b> Editor / Split / Preview, like the Markdown preview. It follows unsaved edits as you type.</li>
+      <li><b>Visual diff:</b> both revisions side by side, with added, removed and changed elements outlined.</li>
+      <li><b>Broad rendering:</b> nested components, images, text, graphs, loaders, lists, groups, Label / Button / ProgressBar / Slider overrides, gears and relations.</li>
+      <li><b>Controllers and screens:</b> switch controller pages and preview on the project's device resolutions.</li>
+      <li><b>Navigation:</b> click an element to jump to its XML, move the caret to highlight it, double-click a nested component to open its file.</li>
+    </ul>
+    <p><b>Getting started:</b> Open a component <code>.xml</code> of a FairyGUI project and click <b>Split</b> in the editor's top-right corner. In a diff, pick <b>FairyGUI preview</b> in the viewer list.</p>
+    <p><b>Requirements:</b> A FairyGUI editor project (a folder with a <code>.fairy</code> file and an <code>assets</code> folder). Everything runs locally in the IDE's embedded browser.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-fairygui-preview#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>1.2.2</b></p>
+    <ul>
+      <li>Clearer description, with links to the documentation.</li>
+    </ul>
+    <p><b>1.2.1</b></p>
+    <ul>
+      <li>The "FairyGUI preview" diff viewer follows the working copy: editing the file or changing it on disk re-renders that side and updates the added / removed / changed marks.</li>
+    </ul>
+    <p><b>1.2.0</b></p>
+    <ul>
+      <li>Files added in a pull request (or otherwise missing from the working copy) now get the "FairyGUI preview" diff viewer.</li>
+      <li>Less memory: a preview hidden for a minute releases its embedded browser and comes back with the same zoom, controller pages and options; canvases and image data are freed as soon as a render replaces them.</li>
+    </ul>
+    <p><b>1.1.0</b></p>
+    <ul>
+      <li>Diff viewer: "FairyGUI preview" in the diff window shows both revisions side by side and marks added, removed and changed elements.</li>
+      <li>Layout matches the FairyGUI editor much more closely: relations now follow FairyGUI's own event order (pivots, centre/right edges kept on resize, percent and ext types, groups, component-level relations), auto-sized text is measured with the project font, controller actions and specific home pages are applied, and gears on Label/Button instances drive their title.</li>
+    </ul>
+    <p><b>1.0.0</b></p>
+    <ul>
+      <li>First release.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+  <plugin id="com.bytelab.lubandiff" url="https://github.com/sertacdincel-byte/rider-luban-table-viewer/releases/download/v1.1.1/LubanTableViewer-1.1.1.zip" version="1.1.1">
+    <idea-version since-build="262" />
+    <name>Luban Table Viewer</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>Shows Luban's binary table data (<code>.bytes</code>, <code>cs-bin</code> target) as tables, and what changed between two revisions row by row.</p>
+    <ul>
+      <li><b>Table view:</b> open a <code>.bytes</code> data file to see its rows and columns, named as in the Excel sheet, with a search field.</li>
+      <li><b>Row-by-row diff:</b> rows are matched by the table's key and marked added, removed or changed. A changed row shows its old cells above the new row.</li>
+      <li><b>Column summary:</b> headers count the changed rows and mark new and removed columns. Filters hide unchanged rows and columns.</li>
+      <li><b>Safe with schema changes:</b> each revision is decoded with the generated code of that same revision, so rows do not shift.</li>
+    </ul>
+    <p><b>Getting started:</b> Open a <code>.bytes</code> file from your Luban output, or show its diff from the Git log.</p>
+    <p><b>Requirements:</b> The generated C# next to the data: a file in <code>&lt;out&gt;/bytes/</code> is decoded with <code>&lt;out&gt;/code/Tables.cs</code>. Other <code>.bytes</code> files are left alone.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>1.1.1</b></p>
+    <ul>
+      <li>Clearer description, with links to the documentation.</li>
+    </ul>
+    <p><b>1.1.0</b></p>
+    <ul>
+      <li>A "Binary" toggle in the diff toolbar switches to the platform binary viewer and back.</li>
+      <li>A changed row is shown as an "old" line (key and changed cells) over a "new" line, with changed cells in red and green.</li>
+      <li>Column headers show how many rows changed in each column; "Only changed columns" hides the rest.</li>
+    </ul>
+    <p><b>1.0.0</b></p>
+    <ul>
+      <li>First release.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+  <plugin id="com.bytelab.nocheckout" url="https://github.com/sertacdincel-byte/rider-merge-without-checkout/releases/download/v0.3.0/MergeWithoutCheckout-0.3.0.zip" version="0.3.0">
+    <idea-version since-build="263" />
+    <name>Merge Without Checkout</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>Merges one Git branch into another, solves the conflicts and pushes, without checking the branch out. No file of the project changes, so Unity does not import or compile anything.</p>
+    <ul>
+      <li><b>From the branch menu:</b> right-click a branch and choose <b>Merge Another Branch into This (No Checkout)</b>.</li>
+      <li><b>In a pull request with conflicts:</b> <b>Without checkout</b>, beside Rider's own Resolve.</li>
+      <li><b>Conflicts at a glance:</b> files in conflict are red in the list of changes of the pull request. <b>Show Conflict</b> opens both sides and their common ancestor, read-only.</li>
+      <li><b>Rider's merge window:</b> conflicts open in the IDE's own three-way merge.</li>
+      <li><b>Safe:</b> nothing but the push changes a branch, and it never forces.</li>
+    </ul>
+    <p><b>Getting started:</b> Right-click the branch that should receive the merge, in the branch popup or in the tree beside the Git log.</p>
+    <p><b>Requirements:</b> Git 2.38 or later. Binary, deleted, renamed and Git LFS files in conflict are not solved; the plugin says which ones and stops.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-merge-without-checkout/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>0.3.0</b></p>
+    <ul>
+      <li>In a pull request with conflicts, the files in conflict are red in the list of changes.</li>
+      <li><b>Show Conflict</b> opens the pull request, the common ancestor and the base branch side by side, read-only. <b>Show conflicts</b> lists all of them.</li>
+      <li>Plugin icon.</li>
+    </ul>
+    <p><b>0.2.0</b></p>
+    <ul>
+      <li><b>Without checkout</b> in a pull request with conflicts, also for branches that were never fetched and for forks that are a remote of the project.</li>
+    </ul>
+    <p><b>0.1.0</b></p>
+    <ul>
+      <li>First version: merge, solve conflicts, commit and push without a checkout.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+  <plugin id="com.bytelab.plasticlog" url="https://github.com/sertacdincel-byte/rider-plastic-log/releases/download/v0.5.1/PlasticLog-0.5.1.zip" version="0.5.1">
+    <idea-version since-build="263" />
+    <name>Plastic Log</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>Work with Unity Version Control (Plastic SCM) in Rider the way you work with Git: Log, history, Commit tab, branches, merge, shelves, fetch and update.</p>
+    <ul>
+      <li><b>Log:</b> commit graph with branch, user, date, text and path filters, and the files and diffs of each changeset.</li>
+      <li><b>Show History</b> of files and folders, followed through renames.</li>
+      <li><b>Commit tab:</b> tick files, write the message, commit.</li>
+      <li><b>Branches:</b> a tree beside the Log and a button in the toolbar, to switch and create branches.</li>
+      <li><b>Fetch and Update Project,</b> with the number of incoming changesets on the branch button.</li>
+      <li><b>Merge, cherry-pick, revert, labels and shelves,</b> with the IDE's own window for conflicts.</li>
+    </ul>
+    <p><b>Getting started:</b> Open the <b>Log</b>. If it is empty, map the project folder to "Unity Version Control" under Settings, Version Control, Directory Mappings.</p>
+    <p><b>Requirements:</b> The official <b>Unity Version Control</b> plugin and the <code>cm</code> client. Undo and everything not listed here stay with the official plugin.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-plastic-log#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>0.5.1</b></p>
+    <ul>
+      <li>New plugin icon, in the same style as the other Bytelab plugins.</li>
+      <li>Clearer description, with links to the documentation.</li>
+    </ul>
+    <p><b>0.5.0</b></p>
+    <ul>
+      <li>Fetch reads the newest history from the server; the branch button shows how many changesets are not in the workspace yet.</li>
+      <li>Rider's own Update Project works. Files changed on both sides are shelved, updated and merged back; an update that would lose something is refused.</li>
+    </ul>
+    <p><b>0.4.0</b></p>
+    <ul>
+      <li>Merge, cherry-pick and revert, with the IDE's own window for conflicts.</li>
+      <li>Labels, and shelves on the server.</li>
+    </ul>
+    <p><b>0.3.0</b></p>
+    <ul>
+      <li>Branch tree beside the Log, branch button in the main toolbar, switching and new branches.</li>
+    </ul>
+    <p><b>0.2.0</b></p>
+    <ul>
+      <li>Show History of files and folders, through renames.</li>
+      <li>The Commit tab instead of the check-in dialog.</li>
+    </ul>
+    <p><b>0.1.0</b></p>
+    <ul>
+      <li>The Log: commit graph, filters, changed files and diffs.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+  <plugin id="com.bytelab.unitydiff" url="https://github.com/sertacdincel-byte/rider-unity-scene-diff/releases/download/v1.1.1/UnitySceneDiff-1.1.1.zip" version="1.1.1">
+    <idea-version since-build="263" />
+    <name>Unity Scene Diff</name>
+    <vendor>Bytelab</vendor>
+    <description><![CDATA[
+    <p>Readable diffs of Unity scenes and prefabs: which objects, components and Inspector fields changed, instead of YAML lines.</p>
+    <ul>
+      <li><b>By change:</b> the same edit on many objects is one row.</li>
+      <li><b>By hierarchy:</b> the changed objects in their tree, with an Inspector-like before and after panel.</li>
+      <li><b>Real names:</b> asset, script and prefab names come from the Git history of each side, or from the project on disk when it is not in Git.</li>
+      <li><b>Text and binary scenes</b> are read, without needing Unity.</li>
+      <li><b>Nothing is dropped silently:</b> lines that cannot be interpreted are listed as they are.</li>
+    </ul>
+    <p><b>Getting started:</b> Open a diff of a <code>.unity</code> or <code>.prefab</code> file and pick <b>Unity scene</b> in the viewer list.</p>
+    <p><b>Requirements:</b> Projects in Git need <code>git</code> on the PATH. Everything runs locally. The viewer's own labels are in Turkish.</p>
+    <p><a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/issues">Report an issue</a></p>
+  ]]></description>
+    <change-notes><![CDATA[
+    <p><b>1.1.1</b></p>
+    <ul>
+      <li>Plugin icon in the same style as the other Bytelab plugins.</li>
+      <li>Clearer description, with links to the documentation.</li>
+    </ul>
+    <p><b>1.1.0</b></p>
+    <ul>
+      <li>Scenes and prefabs saved in Unity's binary format are read, without needing Unity.</li>
+      <li>"Go to line" on a binary scene opens the same scene as Unity text.</li>
+      <li>Old versions of binary scenes are also read from Unity Version Control (Plastic).</li>
+      <li>Without git, asset, script and prefab names come from the project on disk.</li>
+      <li>Git LFS files that have been downloaded are read.</li>
+      <li>Very large scenes need far less memory.</li>
+    </ul>
+    <p><b>1.0.1</b></p>
+    <ul>
+      <li>"Değişmeyen alanlar" now works on prefab instances: the fields are read from the prefab at each side's commit.</li>
+      <li>Fields that differ only because the prefab file changed say so.</li>
+      <li>References that went back to the prefab's value are no longer shown as missing.</li>
+      <li>With several objects selected, fields on which they disagree are marked.</li>
+    </ul>
+    <p><b>1.0.0</b></p>
+    <ul>
+      <li>First release.</li>
+    </ul>
+  ]]></change-notes>
+  </plugin>
+</plugins>
