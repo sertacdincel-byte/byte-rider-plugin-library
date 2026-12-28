@@ -7,7 +7,7 @@
 
 # Byte Rider Plugin Library
 
-**All Bytelab plugins for JetBrains Rider, from one address.**
+**All BYTE plugins for JetBrains Rider, from one address.**
 
 <b>English</b> · <a href="README.tr.md">Türkçe</a>
 
