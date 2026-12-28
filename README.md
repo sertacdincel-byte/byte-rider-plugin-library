@@ -48,6 +48,6 @@ To switch, add the library address first. Then, for each plugin, open **Settings
 
 ## Development
 
-`updatePlugins.xml` is generated; do not edit it. `./update.ps1` (PowerShell 7) rebuilds it from the latest release of every plugin in `plugins.json`, and stops without writing if any of them has a problem. A GitHub workflow runs it daily and on demand. To add a plugin, add its id and repository to `plugins.json` and a row to both READMEs.
+`updatePlugins.xml` is generated; do not edit it. `./update.ps1` (PowerShell 7) rebuilds it from the latest release of every plugin in `plugins.json`, and stops without writing if any of them has a problem. `./publish.ps1` runs it and pushes the result; each plugin's `release.ps1` calls it after a release. To add a plugin, add its id and repository to `plugins.json` and a row to both READMEs.
 
 Do not rename this repository, its branch or the file: installed plugins look for updates at that exact address.
