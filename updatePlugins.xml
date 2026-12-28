@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <plugins>
-  <plugin id="com.bytelab.fbxdiff" url="https://github.com/sertacdincel-byte/rider-fbx-diff/releases/download/v1.0.1/FbxDiff-1.0.1.zip" version="1.0.1">
+  <plugin id="com.bytelab.fbxdiff" url="https://github.com/sertacdincel-byte/rider-fbx-diff/releases/download/v1.0.2/FbxDiff-1.0.2.zip" version="1.0.2">
     <idea-version since-build="262" />
     <name>FBX Diff Viewer</name>
-    <vendor>Bytelab</vendor>
+    <vendor>BYTE</vendor>
     <description><![CDATA[
     <p>View FBX models in 3D inside Rider, and compare two revisions side by side with statistics.</p>
     <ul>
@@ -17,6 +17,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-fbx-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fbx-diff/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.0.2</b></p>
+    <ul>
+      <li>The vendor is now shown as BYTE.</li>
+    </ul>
     <p><b>1.0.1</b></p>
     <ul>
       <li>Clearer description, with links to the documentation.</li>
@@ -27,10 +31,10 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.fguipreview" url="https://github.com/sertacdincel-byte/rider-fairygui-preview/releases/download/v1.2.2/FguiPreview-1.2.2.zip" version="1.2.2">
+  <plugin id="com.bytelab.fguipreview" url="https://github.com/sertacdincel-byte/rider-fairygui-preview/releases/download/v1.2.3/FguiPreview-1.2.3.zip" version="1.2.3">
     <idea-version since-build="262" />
     <name>FairyGUI Preview</name>
-    <vendor>Bytelab</vendor>
+    <vendor>BYTE</vendor>
     <description><![CDATA[
     <p>Live visual preview and visual diff of FairyGUI component XML files, next to the XML editor.</p>
     <ul>
@@ -45,6 +49,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-fairygui-preview#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-fairygui-preview/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.2.3</b></p>
+    <ul>
+      <li>The vendor is now shown as BYTE.</li>
+    </ul>
     <p><b>1.2.2</b></p>
     <ul>
       <li>Clearer description, with links to the documentation.</li>
@@ -69,10 +77,10 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.lubandiff" url="https://github.com/sertacdincel-byte/rider-luban-table-viewer/releases/download/v1.1.1/LubanTableViewer-1.1.1.zip" version="1.1.1">
+  <plugin id="com.bytelab.lubandiff" url="https://github.com/sertacdincel-byte/rider-luban-table-viewer/releases/download/v1.1.2/LubanTableViewer-1.1.2.zip" version="1.1.2">
     <idea-version since-build="262" />
     <name>Luban Table Viewer</name>
-    <vendor>Bytelab</vendor>
+    <vendor>BYTE</vendor>
     <description><![CDATA[
     <p>Shows Luban's binary table data (<code>.bytes</code>, <code>cs-bin</code> target) as tables, and what changed between two revisions row by row.</p>
     <ul>
@@ -86,6 +94,10 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-luban-table-viewer/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.1.2</b></p>
+    <ul>
+      <li>The vendor is now shown as BYTE.</li>
+    </ul>
     <p><b>1.1.1</b></p>
     <ul>
       <li>Clearer description, with links to the documentation.</li>
@@ -136,10 +148,10 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.plasticlog" url="https://github.com/sertacdincel-byte/rider-plastic-log/releases/download/v0.5.1/PlasticLog-0.5.1.zip" version="0.5.1">
+  <plugin id="com.bytelab.plasticlog" url="https://github.com/sertacdincel-byte/rider-plastic-log/releases/download/v0.5.2/PlasticLog-0.5.2.zip" version="0.5.2">
     <idea-version since-build="263" />
     <name>Plastic Log</name>
-    <vendor>Bytelab</vendor>
+    <vendor>BYTE</vendor>
     <description><![CDATA[
     <p>Work with Unity Version Control (Plastic SCM) in Rider the way you work with Git: Log, history, Commit tab, branches, merge, shelves, fetch and update.</p>
     <ul>
@@ -155,9 +167,13 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-plastic-log#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-plastic-log/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>0.5.2</b></p>
+    <ul>
+      <li>The vendor is now shown as BYTE.</li>
+    </ul>
     <p><b>0.5.1</b></p>
     <ul>
-      <li>New plugin icon, in the same style as the other Bytelab plugins.</li>
+      <li>New plugin icon, in the same style as the other BYTE plugins.</li>
       <li>Clearer description, with links to the documentation.</li>
     </ul>
     <p><b>0.5.0</b></p>
@@ -185,10 +201,10 @@
     </ul>
   ]]></change-notes>
   </plugin>
-  <plugin id="com.bytelab.unitydiff" url="https://github.com/sertacdincel-byte/rider-unity-scene-diff/releases/download/v1.1.1/UnitySceneDiff-1.1.1.zip" version="1.1.1">
+  <plugin id="com.bytelab.unitydiff" url="https://github.com/sertacdincel-byte/rider-unity-scene-diff/releases/download/v1.1.2/UnitySceneDiff-1.1.2.zip" version="1.1.2">
     <idea-version since-build="263" />
     <name>Unity Scene Diff</name>
-    <vendor>Bytelab</vendor>
+    <vendor>BYTE</vendor>
     <description><![CDATA[
     <p>Readable diffs of Unity scenes and prefabs: which objects, components and Inspector fields changed, instead of YAML lines.</p>
     <ul>
@@ -203,9 +219,13 @@
     <p><a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff#readme">Documentation</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/blob/main/README.tr.md">T&uuml;rk&ccedil;e</a> &middot; <a href="https://github.com/sertacdincel-byte/rider-unity-scene-diff/issues">Report an issue</a></p>
   ]]></description>
     <change-notes><![CDATA[
+    <p><b>1.1.2</b></p>
+    <ul>
+      <li>The vendor is now shown as BYTE.</li>
+    </ul>
     <p><b>1.1.1</b></p>
     <ul>
-      <li>Plugin icon in the same style as the other Bytelab plugins.</li>
+      <li>Plugin icon in the same style as the other BYTE plugins.</li>
       <li>Clearer description, with links to the documentation.</li>
     </ul>
     <p><b>1.1.0</b></p>
